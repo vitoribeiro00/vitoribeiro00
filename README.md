@@ -1,34 +1,40 @@
-<img align="right" height="300px" src="https://static3.tcdn.com.br/img/img_prod/460977/capacho_sem_codigo_sem_cafe_no_code_no_coffee_programacao_programador_ev_93381_1_0d15c46f05ec1bab09553bc8cafb807d.jpg" />
+# Oi 👋
 
-# Oi :grinning:
 <a href="https://www.linkedin.com/in/vitor-de-almeida-ribeiro-5463b710b/">
   <img src="https://img.shields.io/badge/-vitoribeiro00-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vitor-de-almeida-ribeiro-5463b710b/"/>
 </a>
 
-Meu nome é Vitor.
-Sou Tecnólogo em Analise e Desenvolvimento de Sistemas :mortar_board:.
-<p>
-  Atuo direamente com times de produtos como Desenvolvedor FullStack no ramo financeiro e educacional
-</p>
+Meu nome é Vitor. Sou Tecnólogo em Análise e Desenvolvimento de Sistemas 🎓 e desenvolvedor full stack.
 
-### :rocket: Técnologias
-- No backend uso **Python e NodeJS**
-- No frontend uso **ReactJS com NextJs**
-- No mobile uso **Expo/React Native**
-- No Google Cloud uso **VM e Cloud Functions**
-- No AWS Services **S3 e Lambda Functions**
+## Meu Dev Flow
 
-<!--
-**vitoribeiro00/vitoribeiro00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com um fluxo próprio em todo projeto:
 
-Here are some ideas to get you started:
+1. **Planejar**
+2. **Implementar**
+3. **Testar**
+4. **Revisar**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Uso os modelos do Claude como parceiro em cada etapa, do desenho da solução à revisão do código, para ganhar velocidade sem abrir mão da qualidade.
+
+Aplico IA para melhorar APIs, performance de banco de dados e SEO.
+
+## O que eu faço hoje
+
+- **Proz Educação** — atuo no frontend e no backend, em recursos da Secretaria como agrupamento, rematrícula, relatórios e notificações.
+- **LaSmart** — meu projeto pessoal, um sistema de gestão agrícola com Node.js e TypeScript, PostgreSQL, React Native/Expo e painel web, com operações de drone, relatório mensal MAPA/SEI e acessibilidade.
+
+Passei por setores como agricultura, finanças, educação e eletromobilidade, em projetos com impacto real: ferramentas de planejamento financeiro, plataformas de gestão agrícola e soluções para a saúde.
+
+## 🚀 Tecnologias
+
+- **Backend:** Python e Node.js, com TypeScript
+- **Frontend:** React com Next.js
+- **Mobile:** Expo / React Native
+- **Banco de dados:** PostgreSQL
+- **Cloud:** Google Cloud (VM e Cloud Functions) e AWS (S3 e Lambda)
+- **Outros:** Docker e Git
+
+---
+
+Se você busca um desenvolvedor que combina experiência, IA e paixão por tecnologia, vamos conversar.
