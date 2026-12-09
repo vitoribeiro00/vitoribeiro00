@@ -21,7 +21,7 @@ Aplico IA para melhorar APIs, performance de banco de dados e SEO.
 
 ## O que eu faço hoje
 
-- **Proz Educação** — atuo no frontend e no backend, em recursos da Secretaria como agrupamento, rematrícula, relatórios e notificações.
+- **Proz Educação** — atuo no frontend e no backend, em recursos da Secretaria como rematrícula, relatórios, venda direta e notificações.
 - **LaSmart** — meu projeto pessoal, um sistema de gestão agrícola com Node.js e TypeScript, PostgreSQL, React Native/Expo e painel web, com operações de drone, relatório mensal MAPA/SEI e acessibilidade.
 
 Passei por setores como agricultura, finanças, educação e eletromobilidade, em projetos com impacto real: ferramentas de planejamento financeiro, plataformas de gestão agrícola e soluções para a saúde.
